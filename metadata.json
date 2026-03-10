@@ -1,0 +1,8 @@
+{
+  "name": "AI Krishi Assistant",
+  "description": "Generative AI Powered Agricultural Query Resolution System for farmers.",
+  "requestFramePermissions": [
+    "microphone",
+    "geolocation"
+  ]
+}
